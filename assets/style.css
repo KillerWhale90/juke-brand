@@ -254,7 +254,7 @@ details p{padding:0 40px 26px 0;max-width:62ch;color:#4b463c}
  .askrow{flex-wrap:wrap;justify-content:center;gap:12px}#askq{flex-basis:100%;margin:0 0 4px;text-align:center;font-size:32px}.askrow button{min-width:120px}#ask{bottom:calc(24px + env(safe-area-inset-bottom))}
  body{font-size:16px}
  .top{gap:14px;padding-block:12px}.top nav{gap:16px;margin-inline:auto 0}.top nav a:nth-child(n+3){display:none}.top nav a,.cartbtn{font-size:14px;padding:12px 0}
- .herotext{grid-template-columns:1fr;gap:12px;padding-right:0;bottom:132px}h1{font-size:8.6vw}
+ .herotext{grid-template-columns:1fr;gap:12px;padding-right:0;bottom:132px}h1{font-size:7.5vw}
  .wave{height:60vh}.sw .cap{font-size:14px;padding-bottom:10px}
  .hero{height:200vh}.orbit{height:560vh}.zip{height:240vh}
  .catalog{padding-top:70px}.cathead{margin-bottom:20px}.catbar{width:100%;gap:16px;justify-content:space-between}.sort span{display:none}
