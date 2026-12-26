@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Juke. Уличная одежда от бывшего портного</title>
+<meta name="description" content="Бренд уличной одежды из Санкт-Петербурга. Футболки, лонгсливы, ветровки и кепки с авторскими принтами. Доставка по всей России.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1b1a18">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/rubik.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+(function(d){d.classList.add('js');history.scrollRestoration='manual';
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('calm');
+else if(!location.hash&&!/nointro/.test(location.search))d.classList.add('intro')})(document.documentElement)
+</script>
+</head>
+<body>
+<a class="skip" href="#catalog">К каталогу</a>
+<canvas id="cloth" aria-hidden="true"></canvas>
+
+<header class="top" id="top">
+  <a class="logo" href="#main" aria-label="Juke, наверх">Juke</a>
+  <nav aria-label="Разделы">
+    <a href="#catalog">Каталог</a><a href="#about">О нас</a><a href="#delivery">Доставка</a><a href="#contacts">Контакты</a>
+  </nav>
+  <button class="cartbtn" type="button" data-open="cart">Корзина <b data-count>0</b></button>
+</header>
+
+<main id="main">
+  <section class="hero" id="hero" data-tone="dark">
+    <div class="stick">
+      <canvas id="pin" role="img" aria-label="Juke, серебряная булавка"></canvas>
+      <div class="herotext">
+        <h1><span class="ln"><i>Уличная одежда</i></span><span class="ln"><i>от бывшего портного</i></span></h1>
+        <p class="heronote">Санкт-Петербург, с&nbsp;2023&nbsp;года. Авторские принты, свои лекала, местный пошив.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wave" id="wave" data-tone="dark" aria-label="Дропаем вещи с авторскими принтами. Санкт-Петербург, с 2023 года."><canvas aria-hidden="true"></canvas></section>
+
+  <section class="orbit" id="orbit" data-tone="dark" aria-label="Вещи Juke по кругу">
+    <div class="stick"><div class="ring" id="ring"></div><div class="floor" aria-hidden="true"></div></div>
+  </section>
+
+  <section class="zip" id="zip" data-tone="dark">
+    <div class="stick">
+      <div class="zipword" aria-hidden="true"><span>Каталог</span></div>
+      <canvas aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <section class="catalog" id="catalog" data-tone="light">
+    <div class="cathead">
+      <h2>Каталог</h2>
+      <div class="catbar">
+        <p id="found" aria-live="polite"></p>
+        <button type="button" class="fbtn" id="fopen">Фильтр <b id="fcount"></b></button>
+        <label class="sort"><span>Сначала</span>
+          <select id="sort"><option value="def">популярные</option><option value="asc">дешевле</option><option value="desc">дороже</option><option value="name">по названию</option></select></label>
+      </div>
+    </div>
+    <div class="catgrid">
+      <aside class="filters" id="filters" aria-label="Фильтры">
+        <div class="fhead"><b>Фильтр</b><button type="button" id="fclose">Закрыть</button></div>
+        <label class="switch"><input type="checkbox" id="fstock"><i></i><span>Только в наличии</span></label>
+        <fieldset><legend>Категория</legend><div class="flist" id="fcat"></div></fieldset>
+        <fieldset><legend>Цена</legend>
+          <div class="range" id="range"><i></i><input type="range" id="pmin" aria-label="Цена от"><input type="range" id="pmax" aria-label="Цена до"></div>
+          <div class="rangeval"><span id="vmin"></span><span id="vmax"></span></div></fieldset>
+        <fieldset><legend>Размер</legend><div class="chips" id="fsize"></div></fieldset>
+        <fieldset><legend>Цвет</legend><div class="chips colors" id="fcolor"></div></fieldset>
+        <button type="button" class="reset" id="freset">Сбросить всё</button>
+        <button type="button" class="btn fapply" id="fapply">Показать</button>
+      </aside>
+      <div><div class="grid" id="grid"></div>
+      <div class="empty" id="empty" hidden><p>Под такой фильтр ничего не нашлось.</p><button type="button" class="btn" id="ereset">Сбросить фильтр</button></div></div>
+    </div>
+  </section>
+
+  <section class="about" id="about" data-tone="light">
+    <h2 class="rv">Бренд основал Женя Жук, бывший портной</h2>
+    <div class="story">
+      <figure class="patch p1" data-par=".06"><img loading="lazy" src="assets/p/225538483093_2.webp" alt="Оранжевый шоппер Juke на Дворцовой площади"></figure>
+      <div class="storytext">
+        <p class="big rv">Раньше у него было ателье Juke. Первой вещью бренда стала футболка К’МОН. С&nbsp;неё всё и&nbsp;началось.</p>
+        <p class="rv">Каждая вещь делается с нуля по нашим задумкам: от разработки лекал до пошива. Выбираем лучшие материалы, современные технологии печати и вышивки.</p>
+        <p class="rv">Работаем с местными производствами в&nbsp;Питере. Для нас важно, чтобы эта индустрия жила и процветала.</p>
+      </div>
+      <figure class="patch p2" data-par="-.05"><img loading="lazy" src="assets/p/826854776322_2.webp" alt="Двое в футболках К’МОН на парковке"></figure>
+    </div>
+  </section>
+
+  <section class="gift" id="gift" data-tone="orange">
+    <div class="giftin">
+      <h2 class="rv">Шоппер в&nbsp;подарок к&nbsp;заказу от&nbsp;7&nbsp;000&nbsp;₽</h2>
+      <p class="rv">60 на 40 сантиметров, непромокаемая ткань, фирменный оранжевый.</p>
+      <a class="lnk rv" href="#catalog">Собрать заказ</a>
+    </div>
+    <img loading="lazy" src="assets/p/225538483093_1.webp" alt="Угол оранжевого шоппера Juke">
+  </section>
+
+  <section class="faq" id="delivery" data-tone="light">
+    <h2 class="rv">Доставка, возврат, уход</h2>
+    <div class="acc">
+      <details name="f" open><summary>Сколько ждать заказ</summary><p>Собираем 1–⁠2 дня. По Петербургу СДЭК везёт до пункта выдачи 1–⁠2 дня, по России от 2 до 5 рабочих дней. Трек-номер придёт на почту после оплаты.</p></details>
+      <details name="f"><summary>Сколько стоит доставка</summary><p>До пункта выдачи СДЭК 500 ₽. Отдалённые регионы и страны СНГ считаем отдельно, напишите нам. Курьер по Петербургу тоже по запросу.</p></details>
+      <details name="f"><summary>Можно ли вернуть или обменять</summary><p>Да, 14 дней с даты получения. Нужны товарный вид, упаковка и бирки. Напишите на почту или в чат VK номер заказа и причину. При возврате удерживается стоимость доставки, если это не брак.</p></details>
+      <details name="f"><summary>Как стирать</summary><p>Футболки: до 30 °C, деликатный режим, отжим до 600, гладить с изнанки и не по принту. Флис: до 40 °C, отжим до 400, не гладить. Джинса: застегнуть, вывернуть, 30–⁠40 °C, отжим 800, без кондиционера.</p></details>
+    </div>
+  </section>
+
+  <footer class="foot" id="contacts" data-tone="dark">
+    <canvas class="wave2" aria-hidden="true"></canvas>
+    <div class="footgrid">
+      <div><h3>Потрогать вживую</h3><p>Магазин Trushop<br>Санкт-Петербург, Гороховая, 33<br>каждый день с 10:00 до 21:00<br><a href="tel:+78123106271">+7 812 310-62-71</a></p></div>
+      <div><h3>Онлайн-заказы</h3><p><a href="mailto:jukebrand@yandex.ru">jukebrand@yandex.ru</a><br>+7 961 885-85-44<br>Telegram, на звонки не отвечаем</p></div>
+      <div><h3>Мы в сети</h3><p><a href="https://t.me/juke_brand" rel="noopener">Telegram</a><br><a href="https://vk.com/juke_brand" rel="noopener">VK</a><br><a href="https://www.instagram.com/juke_brand" rel="noopener">Instagram*</a></p></div>
+      <div class="legal"><p>ИП Кучерук Арина Владимировна<br>ИНН 702406649550</p><p><a href="https://juke-brand.ru/privacy">Политика персональных данных</a><br><a href="https://juke-brand.ru/offer">Оферта</a></p><p>*Meta признана экстремистской организацией в России</p></div>
+    </div>
+  </footer>
+</main>
+
+<svg id="trail" aria-hidden="true"><path/></svg>
+<div id="bug" aria-hidden="true"></div>
+
+<div id="deck" class="deck">
+  <img src="assets/img/deck.webp" alt="" width="1600" height="1344">
+  <i class="spk l" aria-hidden="true"></i><i class="spk r" aria-hidden="true"></i>
+  <img class="reel a" src="assets/img/reel.webp" alt=""><img class="reel b" src="assets/img/reel.webp" alt="">
+  <button type="button" class="deckhit" id="deckhit" aria-label="Включить музыку"></button>
+</div>
+<div class="player" id="player">
+  <p id="track"></p>
+  <div class="pkeys"><button type="button" id="prev" aria-label="Предыдущий трек"><svg viewBox="0 0 20 20"><path d="M4 4h2v12H4zM17 4v12L7 10z"/></svg></button><button type="button" id="play" aria-label="Играть"><svg viewBox="0 0 20 20"><path class="ic-play" d="M5 3l12 7-12 7z"/><path class="ic-pause" d="M5 4h3.4v12H5zM11.6 4H15v12h-3.4z"/></svg></button><button type="button" id="next" aria-label="Следующий трек"><svg viewBox="0 0 20 20"><path d="M14 4h2v12h-2zM3 4v12l10-6z"/></svg></button></div>
+  <label class="vol"><span class="vh">Громкость</span><input type="range" id="vol" min="0" max="100" value="35"></label>
+</div>
+
+<dialog id="product" class="sheet" aria-label="Товар"><div id="pbody"></div></dialog>
+<dialog id="cart" class="sheet narrow" aria-label="Корзина"><div id="cbody"></div></dialog>
+
+<div id="needle" aria-hidden="true"><svg class="thr"><path/></svg><svg class="ndl" viewBox="0 0 40 260"><defs><linearGradient id="ng"><stop offset="0" stop-color="#6d6c69"/><stop offset=".4" stop-color="#fff"/><stop offset="1" stop-color="#55534f"/></linearGradient></defs><path fill="url(#ng)" fill-rule="evenodd" d="M20 258C17 200 14 90 14 30 14 12 17 4 20 4s6 8 6 26c0 60-3 170-6 228zM20 14c-1.800-2 6-2 16s.2 16 2 16 2-6 2-16-.2-16-2-16z"/></svg></div>
+<div id="ask" role="group" aria-labelledby="askq">
+  <div class="askrow"><p id="askq">Качаем бит?</p><button type="button" id="yes">Да</button><button type="button" id="no">Нет</button></div>
+  <p id="count" aria-hidden="true"></p>
+</div>
+
+<noscript><p style="padding:40px;background:#f0f0f0;color:#231a0c">Каталогу нужен JavaScript. Заказать можно по почте jukebrand@yandex.ru.</p></noscript>
+<script src="assets/logo.js"></script>
+<script src="assets/products.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
